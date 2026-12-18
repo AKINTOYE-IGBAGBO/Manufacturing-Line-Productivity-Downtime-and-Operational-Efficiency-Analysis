@@ -42,4 +42,4 @@ Excel - Data collection
 
 ###  Insights and Dashboard 
 
-
+[Insights and Dashboard](https://github.com/AKINTOYE-IGBAGBO/Manufacturing-Line-Productivity-Downtime-and-Operational-Efficiency-Analysis/blob/main/Manufacturing%20Line%20Productivity%2C%20Downtime%20and%20Operational%20Efficiency.pptx)
